@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dfkit"
+version = "0.3.0"
+description = "A small, auditable digital forensics toolkit (imaging, FAT, carving, timeline, pcap, log reconstruction)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Advanced Digital Forensics coursework"}]
+dependencies = []
+
+[project.optional-dependencies]
+image = ["Pillow>=10"]
+
+[project.scripts]
+dfkit = "dfkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["dfkit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,5 @@
+# keep the source LF everywhere; the tool runs on Linux and Windows
+* text=auto eol=lf
+*.png binary
+*.img binary
+*.pcap binary
